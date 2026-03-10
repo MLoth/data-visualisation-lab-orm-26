@@ -1,0 +1,3 @@
+from repositories.birds import BirdRepository
+from repositories.birdspotting import BirdSpottingRepository
+from repositories.species import SpeciesRepository
